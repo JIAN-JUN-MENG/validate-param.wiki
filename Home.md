@@ -19,3 +19,5 @@
  **使用注意** 
 
 1. Spring 扫描 @ComponentScan({"com.github.星号星号","替换成自己包的路径.星号星号"})
+
+2. 接口返回值必须为 ValidateResult；使用 ValidateUtil.returnSuccess(data); ValidateUtil.returnError(code,message); 
