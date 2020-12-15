@@ -1,4 +1,4 @@
-[1.0 JAR包下载](https://third-jar.oss-cn-hangzhou.aliyuncs.com/validate-param-1.0.jar)
+[1.0.0 JAR包下载](https://mvnrepository.com/artifact/com.mambaart/validate-param/1.0.0)
 
 **前言:** 
 
