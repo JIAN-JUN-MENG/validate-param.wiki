@@ -1,5 +1,14 @@
 [1.0.0 JAR包下载](https://mvnrepository.com/artifact/com.mambaart/validate-param/1.0.0)
 
+```
+<!-- https://mvnrepository.com/artifact/com.mambaart/validate-param -->
+<dependency>
+    <groupId>com.mambaart</groupId>
+    <artifactId>validate-param</artifactId>
+    <version>1.0.0</version>
+</dependency>
+```
+
 **前言:** 
 
     没有返回参数验证错误提示的接口不是好接口
