@@ -3,7 +3,7 @@
  
 * [示例](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
  
-### 注解参数验证
+### 注解参数验证（Annotation parameter validation）
  
 * [必填验证 _ @RequireField](https://github.com/JIAN-JUN-MENG/validate-param/wiki/%E5%BF%85%E5%A1%AB%E9%AA%8C%E8%AF%81-_-@RequireField)
 
@@ -30,11 +30,11 @@
 * [Date验证 _ @DateIllegal](https://github.com/JIAN-JUN-MENG/validate-param/wiki/Date%E9%AA%8C%E8%AF%81-_-@DateIllegal)
 
  
-### 打印接口参数 Print interface param
+### 打印接口参数（Print interface param）
  
 * [打印参数 _ @PrintParameter](https://github.com/JIAN-JUN-MENG/validate-param/wiki/%E6%89%93%E5%8D%B0%E5%8F%82%E6%95%B0-_-@PrintParameter)
 
 
-### 打印接口参数 Interface verification
+### 打印接口参数（Interface verification）
  
 * [接口验签 _ validateSign(){}](https://github.com/JIAN-JUN-MENG/validate-param/wiki/%E6%8E%A5%E5%8F%A3%E9%AA%8C%E7%AD%BE-_-validateSign()%7B%7D)
