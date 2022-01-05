@@ -31,4 +31,4 @@
 
 2. 接口加上 @ValidateParameter 注解
 
-3. 接口返回值必须为 ValidateResult;使用 ValidateUtil.returnSuccess(data); ValidateUtil.returnError(code,message); 
+3. 接口返回值为 ValidateResult;
