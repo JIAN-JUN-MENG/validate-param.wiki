@@ -9,6 +9,18 @@
 </dependency>
 ```
 
+[1.1.1 JAR包下载](https://mvnrepository.com/artifact/com.mambaart/validate-param/1.0.0)
+
+```
+增加@RemoveSpace注解，移除前后空格
+<!-- https://mvnrepository.com/artifact/com.mambaart/validate-param -->
+<dependency>
+    <groupId>com.mambaart</groupId>
+    <artifactId>validate-param</artifactId>
+    <version>1.1.1</version>
+</dependency>
+```
+
 **前言:** 
 
     没有返回参数验证错误提示的接口不是好接口
